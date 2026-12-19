@@ -1,0 +1,226 @@
+model,modality,analogy,predicted,rank,rank_without_offset,direction_cos
+Base_Base,image,"male speech, man speaking : female speech, woman speaking :: male singing : female singing",child singing,4,4,0.11315717548131943
+Base_Base,audio,"male speech, man speaking : female speech, woman speaking :: male singing : female singing",child singing,2,1,0.35376599431037903
+Base_Base,image_from_audio,"male speech, man speaking : female speech, woman speaking :: male singing : female singing",female singing,1,4,0.3925480544567108
+Base_Base,image,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",people babbling,7,1,0.06399435549974442
+Base_Base,audio,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",child singing,1,5,0.7130797505378723
+Base_Base,image_from_audio,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",people belly laughing,15,1,0.2631153166294098
+Base_Base,image,baby laughter : baby crying :: people giggling : people sobbing,people babbling,5,2,-0.3685015141963959
+Base_Base,audio,baby laughter : baby crying :: people giggling : people sobbing,people sobbing,1,2,0.6334682106971741
+Base_Base,image_from_audio,baby laughter : baby crying :: people giggling : people sobbing,people sneezing,7,2,-0.1574995070695877
+Base_Base,image,dog barking : dog howling :: fox barking : coyote howling,cat hissing,21,13,-0.24505473673343658
+Base_Base,audio,dog barking : dog howling :: fox barking : coyote howling,coyote howling,1,1,0.5263940095901489
+Base_Base,image_from_audio,dog barking : dog howling :: fox barking : coyote howling,lions roaring,8,13,0.020692573860287666
+Base_Base,image,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,playing cello,47,35,0.3254479467868805
+Base_Base,audio,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,playing cello,3,3,0.08720853179693222
+Base_Base,image_from_audio,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,playing cello,8,35,0.378718763589859
+Base_Base_x2InfoNCE_512dim,image,"male speech, man speaking : female speech, woman speaking :: male singing : female singing",child singing,2,2,0.05463921278715134
+Base_Base_x2InfoNCE_512dim,audio,"male speech, man speaking : female speech, woman speaking :: male singing : female singing",child singing,2,1,0.13201749324798584
+Base_Base_x2InfoNCE_512dim,image_from_audio,"male speech, man speaking : female speech, woman speaking :: male singing : female singing",female singing,1,2,0.27933967113494873
+Base_Base_x2InfoNCE_512dim,image,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",people babbling,12,2,0.008116055279970169
+Base_Base_x2InfoNCE_512dim,audio,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",child singing,1,3,0.613080620765686
+Base_Base_x2InfoNCE_512dim,image_from_audio,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",people giggling,14,2,0.062480419874191284
+Base_Base_x2InfoNCE_512dim,image,baby laughter : baby crying :: people giggling : people sobbing,people babbling,8,2,-0.5394798517227173
+Base_Base_x2InfoNCE_512dim,audio,baby laughter : baby crying :: people giggling : people sobbing,people sobbing,1,2,0.5956511497497559
+Base_Base_x2InfoNCE_512dim,image_from_audio,baby laughter : baby crying :: people giggling : people sobbing,people babbling,4,2,-0.20129136741161346
+Base_Base_x2InfoNCE_512dim,image,dog barking : dog howling :: fox barking : coyote howling,otter growling,28,16,-0.27777162194252014
+Base_Base_x2InfoNCE_512dim,audio,dog barking : dog howling :: fox barking : coyote howling,coyote howling,1,1,0.5300043225288391
+Base_Base_x2InfoNCE_512dim,image_from_audio,dog barking : dog howling :: fox barking : coyote howling,eagle screaming,53,16,-0.18949061632156372
+Base_Base_x2InfoNCE_512dim,image,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,playing cello,149,48,0.22096915543079376
+Base_Base_x2InfoNCE_512dim,audio,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,playing cello,12,14,0.2146671712398529
+Base_Base_x2InfoNCE_512dim,image_from_audio,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,playing cello,28,48,0.3085724115371704
+Freeze-ResNet18_Base_r8,image,"male speech, man speaking : female speech, woman speaking :: male singing : female singing",female singing,1,6,0.4124976694583893
+Freeze-ResNet18_Base_r8,audio,"male speech, man speaking : female speech, woman speaking :: male singing : female singing",child singing,2,2,0.2915477156639099
+Freeze-ResNet18_Base_r8,image_from_audio,"male speech, man speaking : female speech, woman speaking :: male singing : female singing",female singing,1,6,0.48352232575416565
+Freeze-ResNet18_Base_r8,image,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",people babbling,3,2,0.3021213114261627
+Freeze-ResNet18_Base_r8,audio,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",child singing,1,3,0.6688128709793091
+Freeze-ResNet18_Base_r8,image_from_audio,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",people babbling,9,2,0.3112252652645111
+Freeze-ResNet18_Base_r8,image,baby laughter : baby crying :: people giggling : people sobbing,people babbling,3,1,-0.265378475189209
+Freeze-ResNet18_Base_r8,audio,baby laughter : baby crying :: people giggling : people sobbing,people sobbing,1,2,0.7448375225067139
+Freeze-ResNet18_Base_r8,image_from_audio,baby laughter : baby crying :: people giggling : people sobbing,people sobbing,1,1,0.2642221748828888
+Freeze-ResNet18_Base_r8,image,dog barking : dog howling :: fox barking : coyote howling,otter growling,5,2,-0.13206441700458527
+Freeze-ResNet18_Base_r8,audio,dog barking : dog howling :: fox barking : coyote howling,coyote howling,1,1,0.4221726655960083
+Freeze-ResNet18_Base_r8,image_from_audio,dog barking : dog howling :: fox barking : coyote howling,chinchilla barking,8,2,-0.17807500064373016
+Freeze-ResNet18_Base_r8,image,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,playing cello,79,53,0.3089529573917389
+Freeze-ResNet18_Base_r8,audio,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,playing cello,4,5,0.23259946703910828
+Freeze-ResNet18_Base_r8,image_from_audio,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,playing cello,16,53,0.35481563210487366
+LoRA-ResNet18-10Frozen_Base_r8,image,"male speech, man speaking : female speech, woman speaking :: male singing : female singing",child singing,2,3,0.2986010015010834
+LoRA-ResNet18-10Frozen_Base_r8,audio,"male speech, man speaking : female speech, woman speaking :: male singing : female singing",female singing,1,1,0.1615256518125534
+LoRA-ResNet18-10Frozen_Base_r8,image_from_audio,"male speech, man speaking : female speech, woman speaking :: male singing : female singing",child singing,2,3,0.30477678775787354
+LoRA-ResNet18-10Frozen_Base_r8,image,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",people babbling,5,3,0.5833495259284973
+LoRA-ResNet18-10Frozen_Base_r8,audio,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",child singing,1,3,0.5011297464370728
+LoRA-ResNet18-10Frozen_Base_r8,image_from_audio,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",child singing,1,3,0.4906483590602875
+LoRA-ResNet18-10Frozen_Base_r8,image,baby laughter : baby crying :: people giggling : people sobbing,people coughing,4,1,-0.21737082302570343
+LoRA-ResNet18-10Frozen_Base_r8,audio,baby laughter : baby crying :: people giggling : people sobbing,people sobbing,1,2,0.6052637100219727
+LoRA-ResNet18-10Frozen_Base_r8,image_from_audio,baby laughter : baby crying :: people giggling : people sobbing,people babbling,2,1,-0.08304603397846222
+LoRA-ResNet18-10Frozen_Base_r8,image,dog barking : dog howling :: fox barking : coyote howling,lions growling,3,3,-0.04526545852422714
+LoRA-ResNet18-10Frozen_Base_r8,audio,dog barking : dog howling :: fox barking : coyote howling,coyote howling,1,1,0.5854583978652954
+LoRA-ResNet18-10Frozen_Base_r8,image_from_audio,dog barking : dog howling :: fox barking : coyote howling,owl hooting,6,3,-0.031388044357299805
+LoRA-ResNet18-10Frozen_Base_r8,image,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,playing cello,2,9,0.40460914373397827
+LoRA-ResNet18-10Frozen_Base_r8,audio,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,foghorn,3,5,0.2639003098011017
+LoRA-ResNet18-10Frozen_Base_r8,image_from_audio,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,playing cello,3,9,0.2607326805591583
+LoRA-ResNet18-r16_Base_x2InfoNCE,image,"male speech, man speaking : female speech, woman speaking :: male singing : female singing",child singing,2,3,0.25409191846847534
+LoRA-ResNet18-r16_Base_x2InfoNCE,audio,"male speech, man speaking : female speech, woman speaking :: male singing : female singing",child singing,2,1,0.3274424970149994
+LoRA-ResNet18-r16_Base_x2InfoNCE,image_from_audio,"male speech, man speaking : female speech, woman speaking :: male singing : female singing",child singing,2,3,0.3682404160499573
+LoRA-ResNet18-r16_Base_x2InfoNCE,image,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",people babbling,12,1,0.21463537216186523
+LoRA-ResNet18-r16_Base_x2InfoNCE,audio,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",child singing,1,4,0.771466076374054
+LoRA-ResNet18-r16_Base_x2InfoNCE,image_from_audio,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",people giggling,13,1,0.3706324100494385
+LoRA-ResNet18-r16_Base_x2InfoNCE,image,baby laughter : baby crying :: people giggling : people sobbing,cutting hair with electric trimmers,6,1,-0.2925634980201721
+LoRA-ResNet18-r16_Base_x2InfoNCE,audio,baby laughter : baby crying :: people giggling : people sobbing,people sobbing,1,2,0.4363178312778473
+LoRA-ResNet18-r16_Base_x2InfoNCE,image_from_audio,baby laughter : baby crying :: people giggling : people sobbing,people babbling,2,1,0.11645827442407608
+LoRA-ResNet18-r16_Base_x2InfoNCE,image,dog barking : dog howling :: fox barking : coyote howling,chinchilla barking,31,17,-0.34858888387680054
+LoRA-ResNet18-r16_Base_x2InfoNCE,audio,dog barking : dog howling :: fox barking : coyote howling,coyote howling,1,1,0.3556109666824341
+LoRA-ResNet18-r16_Base_x2InfoNCE,image_from_audio,dog barking : dog howling :: fox barking : coyote howling,chinchilla barking,38,17,-0.17783798277378082
+LoRA-ResNet18-r16_Base_x2InfoNCE,image,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,playing cello,14,15,0.40663933753967285
+LoRA-ResNet18-r16_Base_x2InfoNCE,audio,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,foghorn,3,4,0.0737186074256897
+LoRA-ResNet18-r16_Base_x2InfoNCE,image_from_audio,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,playing cello,8,15,0.3360377550125122
+LoRA-ResNet18-r16_Base_x2InfoNCE_512dim,image,"male speech, man speaking : female speech, woman speaking :: male singing : female singing",child singing,4,10,0.10135942697525024
+LoRA-ResNet18-r16_Base_x2InfoNCE_512dim,audio,"male speech, man speaking : female speech, woman speaking :: male singing : female singing",singing choir,3,2,0.10530660301446915
+LoRA-ResNet18-r16_Base_x2InfoNCE_512dim,image_from_audio,"male speech, man speaking : female speech, woman speaking :: male singing : female singing",female singing,1,10,0.3578423857688904
+LoRA-ResNet18-r16_Base_x2InfoNCE_512dim,image,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",people babbling,11,1,-0.07813253253698349
+LoRA-ResNet18-r16_Base_x2InfoNCE_512dim,audio,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",child singing,1,4,0.5100266933441162
+LoRA-ResNet18-r16_Base_x2InfoNCE_512dim,image_from_audio,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",people babbling,16,1,0.000582217238843441
+LoRA-ResNet18-r16_Base_x2InfoNCE_512dim,image,baby laughter : baby crying :: people giggling : people sobbing,people coughing,5,2,-0.07038380205631256
+LoRA-ResNet18-r16_Base_x2InfoNCE_512dim,audio,baby laughter : baby crying :: people giggling : people sobbing,people sobbing,1,2,0.6527050733566284
+LoRA-ResNet18-r16_Base_x2InfoNCE_512dim,image_from_audio,baby laughter : baby crying :: people giggling : people sobbing,people babbling,7,2,-0.0585939921438694
+LoRA-ResNet18-r16_Base_x2InfoNCE_512dim,image,dog barking : dog howling :: fox barking : coyote howling,otter growling,30,6,-0.36613619327545166
+LoRA-ResNet18-r16_Base_x2InfoNCE_512dim,audio,dog barking : dog howling :: fox barking : coyote howling,coyote howling,1,4,0.3894125521183014
+LoRA-ResNet18-r16_Base_x2InfoNCE_512dim,image_from_audio,dog barking : dog howling :: fox barking : coyote howling,otter growling,21,6,-0.01240463461726904
+LoRA-ResNet18-r16_Base_x2InfoNCE_512dim,image,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,playing cello,57,50,0.29492080211639404
+LoRA-ResNet18-r16_Base_x2InfoNCE_512dim,audio,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,foghorn,4,5,0.24300932884216309
+LoRA-ResNet18-r16_Base_x2InfoNCE_512dim,image_from_audio,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,playing cello,28,50,0.20813362300395966
+LoRA-ResNet18-r4_Base_x2InfoNCE,image,"male speech, man speaking : female speech, woman speaking :: male singing : female singing","child speech, kid speaking",11,8,0.07777843624353409
+LoRA-ResNet18-r4_Base_x2InfoNCE,audio,"male speech, man speaking : female speech, woman speaking :: male singing : female singing",female singing,1,1,0.3906537592411041
+LoRA-ResNet18-r4_Base_x2InfoNCE,image_from_audio,"male speech, man speaking : female speech, woman speaking :: male singing : female singing",child singing,3,8,0.13199342787265778
+LoRA-ResNet18-r4_Base_x2InfoNCE,image,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",people babbling,10,2,0.01833946257829666
+LoRA-ResNet18-r4_Base_x2InfoNCE,audio,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",child singing,1,5,0.7828564047813416
+LoRA-ResNet18-r4_Base_x2InfoNCE,image_from_audio,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",people giggling,9,2,0.12118041515350342
+LoRA-ResNet18-r4_Base_x2InfoNCE,image,baby laughter : baby crying :: people giggling : people sobbing,people eating noodle,16,2,-0.6520857214927673
+LoRA-ResNet18-r4_Base_x2InfoNCE,audio,baby laughter : baby crying :: people giggling : people sobbing,people sobbing,1,2,0.4524693191051483
+LoRA-ResNet18-r4_Base_x2InfoNCE,image_from_audio,baby laughter : baby crying :: people giggling : people sobbing,people babbling,2,2,-0.08326443284749985
+LoRA-ResNet18-r4_Base_x2InfoNCE,image,dog barking : dog howling :: fox barking : coyote howling,eagle screaming,16,7,-0.2293611317873001
+LoRA-ResNet18-r4_Base_x2InfoNCE,audio,dog barking : dog howling :: fox barking : coyote howling,coyote howling,1,2,0.48724958300590515
+LoRA-ResNet18-r4_Base_x2InfoNCE,image_from_audio,dog barking : dog howling :: fox barking : coyote howling,wind chime,53,7,-0.2364249974489212
+LoRA-ResNet18-r4_Base_x2InfoNCE,image,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,"playing violin, fiddle",134,65,0.3679083585739136
+LoRA-ResNet18-r4_Base_x2InfoNCE,audio,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,playing cello,10,16,0.07056263834238052
+LoRA-ResNet18-r4_Base_x2InfoNCE,image_from_audio,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,playing cello,41,65,0.28293225169181824
+LoRA-ResNet18-r4_Base_x2InfoNCE_512dim,image,"male speech, man speaking : female speech, woman speaking :: male singing : female singing",people sniggering,7,3,0.09037253260612488
+LoRA-ResNet18-r4_Base_x2InfoNCE_512dim,audio,"male speech, man speaking : female speech, woman speaking :: male singing : female singing",child singing,2,1,0.3023940622806549
+LoRA-ResNet18-r4_Base_x2InfoNCE_512dim,image_from_audio,"male speech, man speaking : female speech, woman speaking :: male singing : female singing",female singing,1,3,0.24286136031150818
+LoRA-ResNet18-r4_Base_x2InfoNCE_512dim,image,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",baby crying,14,1,-0.05942704901099205
+LoRA-ResNet18-r4_Base_x2InfoNCE_512dim,audio,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",child singing,1,4,0.7145254015922546
+LoRA-ResNet18-r4_Base_x2InfoNCE_512dim,image_from_audio,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",people belly laughing,16,1,0.0044981129467487335
+LoRA-ResNet18-r4_Base_x2InfoNCE_512dim,image,baby laughter : baby crying :: people giggling : people sobbing,people eating crisps,18,4,-0.36037588119506836
+LoRA-ResNet18-r4_Base_x2InfoNCE_512dim,audio,baby laughter : baby crying :: people giggling : people sobbing,people sobbing,1,2,0.41098523139953613
+LoRA-ResNet18-r4_Base_x2InfoNCE_512dim,image_from_audio,baby laughter : baby crying :: people giggling : people sobbing,people babbling,20,4,-0.28382378816604614
+LoRA-ResNet18-r4_Base_x2InfoNCE_512dim,image,dog barking : dog howling :: fox barking : coyote howling,cricket chirping,30,19,-0.1265144646167755
+LoRA-ResNet18-r4_Base_x2InfoNCE_512dim,audio,dog barking : dog howling :: fox barking : coyote howling,coyote howling,1,3,0.49120837450027466
+LoRA-ResNet18-r4_Base_x2InfoNCE_512dim,image_from_audio,dog barking : dog howling :: fox barking : coyote howling,snake hissing,58,19,-0.18378937244415283
+LoRA-ResNet18-r4_Base_x2InfoNCE_512dim,image,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,"playing violin, fiddle",120,53,0.3105556070804596
+LoRA-ResNet18-r4_Base_x2InfoNCE_512dim,audio,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,playing cello,29,31,0.1578279435634613
+LoRA-ResNet18-r4_Base_x2InfoNCE_512dim,image_from_audio,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,playing cello,30,53,0.38747963309288025
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE,image,"male speech, man speaking : female speech, woman speaking :: male singing : female singing",child singing,2,4,0.2618056535720825
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE,audio,"male speech, man speaking : female speech, woman speaking :: male singing : female singing",child singing,2,2,0.2336011677980423
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE,image_from_audio,"male speech, man speaking : female speech, woman speaking :: male singing : female singing",child singing,2,4,0.33966222405433655
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE,image,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",people babbling,2,3,0.5719304084777832
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE,audio,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",child singing,1,4,0.6953670978546143
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE,image_from_audio,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",people babbling,2,3,0.5019210577011108
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE,image,baby laughter : baby crying :: people giggling : people sobbing,people sneezing,24,3,-0.2743794322013855
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE,audio,baby laughter : baby crying :: people giggling : people sobbing,people sobbing,1,2,0.5188641548156738
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE,image_from_audio,baby laughter : baby crying :: people giggling : people sobbing,people babbling,4,3,-0.08316905051469803
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE,image,dog barking : dog howling :: fox barking : coyote howling,chinchilla barking,7,3,-0.25212526321411133
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE,audio,dog barking : dog howling :: fox barking : coyote howling,coyote howling,1,1,0.4138752520084381
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE,image_from_audio,dog barking : dog howling :: fox barking : coyote howling,"donkey, ass braying",3,3,0.10207065939903259
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE,image,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,playing cello,32,22,0.382890522480011
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE,audio,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,foghorn,3,7,0.07223054766654968
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE,image_from_audio,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,playing cello,6,22,0.07443735003471375
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE_512dim,image,"male speech, man speaking : female speech, woman speaking :: male singing : female singing",child singing,2,4,0.42036300897598267
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE_512dim,audio,"male speech, man speaking : female speech, woman speaking :: male singing : female singing",child singing,2,1,0.23560169339179993
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE_512dim,image_from_audio,"male speech, man speaking : female speech, woman speaking :: male singing : female singing",female singing,1,4,0.39245009422302246
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE_512dim,image,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",child singing,1,2,0.5822749137878418
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE_512dim,audio,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",child singing,1,2,0.6148459315299988
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE_512dim,image_from_audio,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",people sniggering,5,2,0.4045572876930237
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE_512dim,image,baby laughter : baby crying :: people giggling : people sobbing,people coughing,4,2,-0.03437722101807594
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE_512dim,audio,baby laughter : baby crying :: people giggling : people sobbing,people sobbing,1,2,0.46479296684265137
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE_512dim,image_from_audio,baby laughter : baby crying :: people giggling : people sobbing,people babbling,3,2,-0.015836287289857864
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE_512dim,image,dog barking : dog howling :: fox barking : coyote howling,otter growling,9,11,0.012077389284968376
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE_512dim,audio,dog barking : dog howling :: fox barking : coyote howling,coyote howling,1,1,0.4594030976295471
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE_512dim,image_from_audio,dog barking : dog howling :: fox barking : coyote howling,otter growling,22,11,-0.04606418311595917
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE_512dim,image,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,playing cello,12,15,0.4933367967605591
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE_512dim,audio,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,playing cello,2,2,0.18017739057540894
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE_512dim,image_from_audio,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,playing cello,2,15,0.4415339231491089
+LoRA-ResNet18-r8_Base_x2InfoNCE,image,"male speech, man speaking : female speech, woman speaking :: male singing : female singing",playing tambourine,7,5,-0.02807375229895115
+LoRA-ResNet18-r8_Base_x2InfoNCE,audio,"male speech, man speaking : female speech, woman speaking :: male singing : female singing",singing choir,3,2,0.1821068823337555
+LoRA-ResNet18-r8_Base_x2InfoNCE,image_from_audio,"male speech, man speaking : female speech, woman speaking :: male singing : female singing",people sniggering,3,5,0.0678599402308464
+LoRA-ResNet18-r8_Base_x2InfoNCE,image,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",people giggling,15,3,-0.2345113307237625
+LoRA-ResNet18-r8_Base_x2InfoNCE,audio,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",baby crying,2,6,0.6967655420303345
+LoRA-ResNet18-r8_Base_x2InfoNCE,image_from_audio,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",people giggling,27,3,-0.07589983195066452
+LoRA-ResNet18-r8_Base_x2InfoNCE,image,baby laughter : baby crying :: people giggling : people sobbing,people eating crisps,31,8,-0.7062297463417053
+LoRA-ResNet18-r8_Base_x2InfoNCE,audio,baby laughter : baby crying :: people giggling : people sobbing,people sobbing,1,2,0.508526623249054
+LoRA-ResNet18-r8_Base_x2InfoNCE,image_from_audio,baby laughter : baby crying :: people giggling : people sobbing,people gargling,28,8,-0.3235751986503601
+LoRA-ResNet18-r8_Base_x2InfoNCE,image,dog barking : dog howling :: fox barking : coyote howling,eagle screaming,67,30,-0.34250205755233765
+LoRA-ResNet18-r8_Base_x2InfoNCE,audio,dog barking : dog howling :: fox barking : coyote howling,elk bugling,2,10,0.626817524433136
+LoRA-ResNet18-r8_Base_x2InfoNCE,image_from_audio,dog barking : dog howling :: fox barking : coyote howling,popping popcorn,73,30,-0.14949287474155426
+LoRA-ResNet18-r8_Base_x2InfoNCE,image,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,people burping,8,31,0.671429455280304
+LoRA-ResNet18-r8_Base_x2InfoNCE,audio,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,playing cello,9,9,0.1164136454463005
+LoRA-ResNet18-r8_Base_x2InfoNCE,image_from_audio,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,playing erhu,22,31,0.303448349237442
+LoRA-ResNet18-r8_Base_x2InfoNCE_512dim,image,"male speech, man speaking : female speech, woman speaking :: male singing : female singing",people sniggering,7,4,0.2538725435733795
+LoRA-ResNet18-r8_Base_x2InfoNCE_512dim,audio,"male speech, man speaking : female speech, woman speaking :: male singing : female singing",child singing,2,1,0.11213767528533936
+LoRA-ResNet18-r8_Base_x2InfoNCE_512dim,image_from_audio,"male speech, man speaking : female speech, woman speaking :: male singing : female singing",child singing,2,4,0.17711786925792694
+LoRA-ResNet18-r8_Base_x2InfoNCE_512dim,image,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",people babbling,18,2,0.06802591681480408
+LoRA-ResNet18-r8_Base_x2InfoNCE_512dim,audio,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",child singing,1,3,0.5711119174957275
+LoRA-ResNet18-r8_Base_x2InfoNCE_512dim,image_from_audio,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",baby laughter,3,2,0.1075909212231636
+LoRA-ResNet18-r8_Base_x2InfoNCE_512dim,image,baby laughter : baby crying :: people giggling : people sobbing,people eating apple,18,2,-0.36567506194114685
+LoRA-ResNet18-r8_Base_x2InfoNCE_512dim,audio,baby laughter : baby crying :: people giggling : people sobbing,people sobbing,1,2,0.39460989832878113
+LoRA-ResNet18-r8_Base_x2InfoNCE_512dim,image_from_audio,baby laughter : baby crying :: people giggling : people sobbing,people babbling,8,2,-0.24303215742111206
+LoRA-ResNet18-r8_Base_x2InfoNCE_512dim,image,dog barking : dog howling :: fox barking : coyote howling,eagle screaming,10,5,-0.1871606707572937
+LoRA-ResNet18-r8_Base_x2InfoNCE_512dim,audio,dog barking : dog howling :: fox barking : coyote howling,whale calling,10,10,0.3455507159233093
+LoRA-ResNet18-r8_Base_x2InfoNCE_512dim,image_from_audio,dog barking : dog howling :: fox barking : coyote howling,eagle screaming,60,5,-0.0007334854453802109
+LoRA-ResNet18-r8_Base_x2InfoNCE_512dim,image,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,church bell ringing,98,44,0.27175724506378174
+LoRA-ResNet18-r8_Base_x2InfoNCE_512dim,audio,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,playing cello,4,3,0.22886508703231812
+LoRA-ResNet18-r8_Base_x2InfoNCE_512dim,image_from_audio,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,playing erhu,26,44,0.36560118198394775
+LoRA-ResNet18_Base_r8,image,"male speech, man speaking : female speech, woman speaking :: male singing : female singing",child singing,10,6,0.016006067395210266
+LoRA-ResNet18_Base_r8,audio,"male speech, man speaking : female speech, woman speaking :: male singing : female singing",child singing,2,1,0.2245221585035324
+LoRA-ResNet18_Base_r8,image_from_audio,"male speech, man speaking : female speech, woman speaking :: male singing : female singing",child singing,2,6,0.19981099665164948
+LoRA-ResNet18_Base_r8,image,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",people babbling,12,1,-0.13811105489730835
+LoRA-ResNet18_Base_r8,audio,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",child singing,1,3,0.7096455097198486
+LoRA-ResNet18_Base_r8,image_from_audio,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",people giggling,14,1,-0.0708848163485527
+LoRA-ResNet18_Base_r8,image,baby laughter : baby crying :: people giggling : people sobbing,people eating crisps,4,1,-0.28094470500946045
+LoRA-ResNet18_Base_r8,audio,baby laughter : baby crying :: people giggling : people sobbing,people sobbing,1,2,0.653812825679779
+LoRA-ResNet18_Base_r8,image_from_audio,baby laughter : baby crying :: people giggling : people sobbing,people sobbing,1,1,0.08262413740158081
+LoRA-ResNet18_Base_r8,image,dog barking : dog howling :: fox barking : coyote howling,otter growling,9,12,-0.0069459411315619946
+LoRA-ResNet18_Base_r8,audio,dog barking : dog howling :: fox barking : coyote howling,coyote howling,1,1,0.5287944674491882
+LoRA-ResNet18_Base_r8,image_from_audio,dog barking : dog howling :: fox barking : coyote howling,cat hissing,18,12,-0.10214995592832565
+LoRA-ResNet18_Base_r8,image,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,playing cello,122,59,0.2850043475627899
+LoRA-ResNet18_Base_r8,audio,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,playing cello,2,3,0.1661936342716217
+LoRA-ResNet18_Base_r8,image_from_audio,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,playing cello,28,59,0.38692936301231384
+LoRA-ResNet50-r8_Base_x2InfoNCE,image,"male speech, man speaking : female speech, woman speaking :: male singing : female singing",child singing,15,2,-0.06530756503343582
+LoRA-ResNet50-r8_Base_x2InfoNCE,audio,"male speech, man speaking : female speech, woman speaking :: male singing : female singing",child singing,3,2,0.1002848893404007
+LoRA-ResNet50-r8_Base_x2InfoNCE,image_from_audio,"male speech, man speaking : female speech, woman speaking :: male singing : female singing",child singing,2,2,0.16167132556438446
+LoRA-ResNet50-r8_Base_x2InfoNCE,image,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",people babbling,14,1,0.2649982273578644
+LoRA-ResNet50-r8_Base_x2InfoNCE,audio,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",baby crying,2,3,0.5700341463088989
+LoRA-ResNet50-r8_Base_x2InfoNCE,image_from_audio,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",people giggling,14,1,0.1474314033985138
+LoRA-ResNet50-r8_Base_x2InfoNCE,image,baby laughter : baby crying :: people giggling : people sobbing,people babbling,9,2,-0.3785052001476288
+LoRA-ResNet50-r8_Base_x2InfoNCE,audio,baby laughter : baby crying :: people giggling : people sobbing,children shouting,2,2,0.41781896352767944
+LoRA-ResNet50-r8_Base_x2InfoNCE,image_from_audio,baby laughter : baby crying :: people giggling : people sobbing,people babbling,2,2,-0.005311181768774986
+LoRA-ResNet50-r8_Base_x2InfoNCE,image,dog barking : dog howling :: fox barking : coyote howling,chinchilla barking,10,10,-0.06406905502080917
+LoRA-ResNet50-r8_Base_x2InfoNCE,audio,dog barking : dog howling :: fox barking : coyote howling,whale calling,2,1,0.4236641526222229
+LoRA-ResNet50-r8_Base_x2InfoNCE,image_from_audio,dog barking : dog howling :: fox barking : coyote howling,eagle screaming,52,10,-0.02441190928220749
+LoRA-ResNet50-r8_Base_x2InfoNCE,image,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,playing cello,63,59,0.38693299889564514
+LoRA-ResNet50-r8_Base_x2InfoNCE,audio,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,playing cello,3,6,0.27488309144973755
+LoRA-ResNet50-r8_Base_x2InfoNCE,image_from_audio,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,playing cello,33,59,0.3288590908050537
+LoRA-ResNet50_Base_r8,image,"male speech, man speaking : female speech, woman speaking :: male singing : female singing",child singing,5,3,0.18301041424274445
+LoRA-ResNet50_Base_r8,audio,"male speech, man speaking : female speech, woman speaking :: male singing : female singing",child singing,2,1,0.12759460508823395
+LoRA-ResNet50_Base_r8,image_from_audio,"male speech, man speaking : female speech, woman speaking :: male singing : female singing",child singing,2,3,0.2277112752199173
+LoRA-ResNet50_Base_r8,image,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",people babbling,16,2,0.3281995356082916
+LoRA-ResNet50_Base_r8,audio,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",child singing,1,3,0.6387205123901367
+LoRA-ResNet50_Base_r8,image_from_audio,"male speech, man speaking : child speech, kid speaking :: male singing : child singing",people giggling,5,2,0.318149596452713
+LoRA-ResNet50_Base_r8,image,baby laughter : baby crying :: people giggling : people sobbing,people babbling,4,2,-0.5653411746025085
+LoRA-ResNet50_Base_r8,audio,baby laughter : baby crying :: people giggling : people sobbing,people sobbing,1,2,0.49090442061424255
+LoRA-ResNet50_Base_r8,image_from_audio,baby laughter : baby crying :: people giggling : people sobbing,people sobbing,1,2,0.13138456642627716
+LoRA-ResNet50_Base_r8,image,dog barking : dog howling :: fox barking : coyote howling,lions roaring,8,9,-0.04711635783314705
+LoRA-ResNet50_Base_r8,audio,dog barking : dog howling :: fox barking : coyote howling,coyote howling,1,2,0.4516926407814026
+LoRA-ResNet50_Base_r8,image_from_audio,dog barking : dog howling :: fox barking : coyote howling,lions roaring,27,9,-0.007578279357403517
+LoRA-ResNet50_Base_r8,image,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,playing cello,12,18,0.4178500473499298
+LoRA-ResNet50_Base_r8,audio,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,playing cello,3,4,0.26369255781173706
+LoRA-ResNet50_Base_r8,image_from_audio,playing acoustic guitar : playing electric guitar :: playing double bass : playing bass guitar,playing cello,10,18,0.39170876145362854

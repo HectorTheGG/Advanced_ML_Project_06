@@ -1,0 +1,361 @@
+model,group,A,B,modality,classes,relatedness,image_audio_overlap,chance_overlap
+Base_Base,same_animal,dog barking,dog howling,image,cat caterwauling,,0.0,0.1487857142857143
+Base_Base,same_animal,dog barking,dog howling,audio,dog bow-wow,,0.0,0.1487857142857143
+Base_Base,same_animal,cat purring,cat growling,image,ferret dooking > dog growling,,0.0,0.1487857142857143
+Base_Base,same_animal,cat purring,cat growling,audio,chinchilla barking > cat hissing,,0.0,0.1487857142857143
+Base_Base,related,dog howling,cat meowing,image,cat caterwauling > dog barking > dog bow-wow,,0.3333333333333333,0.1487857142857143
+Base_Base,related,dog howling,cat meowing,audio,cat caterwauling,,0.3333333333333333,0.1487857142857143
+Base_Base,related,"male speech, man speaking",male singing,image,child singing,,0.0,0.1487857142857143
+Base_Base,related,"male speech, man speaking",male singing,audio,"female speech, woman speaking > singing choir",,0.0,0.1487857142857143
+Base_Base,related,"playing violin, fiddle",playing double bass,image,playing clarinet > playing cello,,1.0,0.1487857142857143
+Base_Base,related,"playing violin, fiddle",playing double bass,audio,playing clarinet > playing cello,,1.0,0.1487857142857143
+Base_Base,related,raining,waterfall burbling,image,lighting firecrackers > stream burbling,,0.5,0.1487857142857143
+Base_Base,related,raining,waterfall burbling,audio,stream burbling,,0.5,0.1487857142857143
+Base_Base,related,thunder,fireworks banging,image,volcano explosion > raining > strike lighter,,0.0,0.1487857142857143
+Base_Base,related,thunder,fireworks banging,audio,ocean burbling > wind noise > firing cannon > lighting firecrackers,,0.0,0.1487857142857143
+Base_Base,sound_alike,baby crying,cat caterwauling,image,people sneezing > cat meowing > dog barking,,0.25,0.1487857142857143
+Base_Base,sound_alike,baby crying,cat caterwauling,audio,people sobbing > cat meowing,,0.25,0.1487857142857143
+Base_Base,sound_alike,raining,fire crackling,image,lighting firecrackers > strike lighter,,0.0,0.1487857142857143
+Base_Base,sound_alike,raining,fire crackling,audio,wind rustling leaves > people eating,,0.0,0.1487857142857143
+Base_Base,sound_alike,typing on computer keyboard,tap dancing,image,typing on typewriter > cell phone buzzing > door slamming > people shuffling,,0.16666666666666666,0.1487857142857143
+Base_Base,sound_alike,typing on computer keyboard,tap dancing,audio,typing on typewriter > plastic bottle crushing > rope skipping,,0.16666666666666666,0.1487857142857143
+Base_Base,unrelated_control,dog barking,playing piano,image,cat meowing > mouse squeaking > playing zither,,0.25,0.1487857142857143
+Base_Base,unrelated_control,dog barking,playing piano,audio,dog bow-wow > playing zither,,0.25,0.1487857142857143
+Base_Base,unrelated_control,train horning,frog croaking,image,"railroad car, train wagon > vehicle horn, car horn, honking > foghorn > police radio chatter > people farting",,0.3333333333333333,0.1487857142857143
+Base_Base,unrelated_control,train horning,frog croaking,audio,"railroad car, train wagon > vehicle horn, car horn, honking > duck quacking",,0.3333333333333333,0.1487857142857143
+Base_Base_x2InfoNCE_512dim,same_animal,dog barking,dog howling,image,cat meowing > cat caterwauling,,0.0,0.11656349206349208
+Base_Base_x2InfoNCE_512dim,same_animal,dog barking,dog howling,audio,dog bow-wow,,0.0,0.11656349206349208
+Base_Base_x2InfoNCE_512dim,same_animal,cat purring,cat growling,image,ferret dooking > dog growling,,0.0,0.11656349206349208
+Base_Base_x2InfoNCE_512dim,same_animal,cat purring,cat growling,audio,chinchilla barking > cat hissing,,0.0,0.11656349206349208
+Base_Base_x2InfoNCE_512dim,related,dog howling,cat meowing,image,cat caterwauling > dog barking,,0.5,0.11656349206349208
+Base_Base_x2InfoNCE_512dim,related,dog howling,cat meowing,audio,cat caterwauling,,0.5,0.11656349206349208
+Base_Base_x2InfoNCE_512dim,related,"male speech, man speaking",male singing,image,"yodelling > female speech, woman speaking",,0.3333333333333333,0.11656349206349208
+Base_Base_x2InfoNCE_512dim,related,"male speech, man speaking",male singing,audio,"female speech, woman speaking > female singing",,0.3333333333333333,0.11656349206349208
+Base_Base_x2InfoNCE_512dim,related,"playing violin, fiddle",playing double bass,image,playing clarinet > playing cello,,1.0,0.11656349206349208
+Base_Base_x2InfoNCE_512dim,related,"playing violin, fiddle",playing double bass,audio,playing clarinet > playing cello,,1.0,0.11656349206349208
+Base_Base_x2InfoNCE_512dim,related,raining,waterfall burbling,image,lighting firecrackers > stream burbling,,0.5,0.11656349206349208
+Base_Base_x2InfoNCE_512dim,related,raining,waterfall burbling,audio,stream burbling,,0.5,0.11656349206349208
+Base_Base_x2InfoNCE_512dim,related,thunder,fireworks banging,image,foghorn > raining,,0.0,0.11656349206349208
+Base_Base_x2InfoNCE_512dim,related,thunder,fireworks banging,audio,wind noise > firing cannon > lighting firecrackers,,0.0,0.11656349206349208
+Base_Base_x2InfoNCE_512dim,sound_alike,baby crying,cat caterwauling,image,people giggling > people sobbing > people belly laughing > people sneezing > cat growling > dog barking,,0.14285714285714285,0.11656349206349208
+Base_Base_x2InfoNCE_512dim,sound_alike,baby crying,cat caterwauling,audio,people sobbing > cat meowing,,0.14285714285714285,0.11656349206349208
+Base_Base_x2InfoNCE_512dim,sound_alike,raining,fire crackling,image,lighting firecrackers > blowtorch igniting,,0.0,0.11656349206349208
+Base_Base_x2InfoNCE_512dim,sound_alike,raining,fire crackling,audio,wind rustling leaves > people eating,,0.0,0.11656349206349208
+Base_Base_x2InfoNCE_512dim,sound_alike,typing on computer keyboard,tap dancing,image,typing on typewriter > writing on blackboard with chalk > door slamming > skateboarding > rope skipping,,0.3333333333333333,0.11656349206349208
+Base_Base_x2InfoNCE_512dim,sound_alike,typing on computer keyboard,tap dancing,audio,typing on typewriter > hammering nails > rope skipping,,0.3333333333333333,0.11656349206349208
+Base_Base_x2InfoNCE_512dim,unrelated_control,dog barking,playing piano,image,cat meowing > mouse squeaking > playing zither,,0.2,0.11656349206349208
+Base_Base_x2InfoNCE_512dim,unrelated_control,dog barking,playing piano,audio,"dog bow-wow > playing zither > playing steel guitar, slide guitar",,0.2,0.11656349206349208
+Base_Base_x2InfoNCE_512dim,unrelated_control,train horning,frog croaking,image,"railroad car, train wagon > civil defense siren > police radio chatter > fly, housefly buzzing > people farting",,0.14285714285714285,0.11656349206349208
+Base_Base_x2InfoNCE_512dim,unrelated_control,train horning,frog croaking,audio,"vehicle horn, car horn, honking > mosquito buzzing > people farting",,0.14285714285714285,0.11656349206349208
+Freeze-ResNet18_Base_r8,same_animal,dog barking,dog howling,image,cat caterwauling,,0.0,0.14151984126984127
+Freeze-ResNet18_Base_r8,same_animal,dog barking,dog howling,audio,dog bow-wow,,0.0,0.14151984126984127
+Freeze-ResNet18_Base_r8,same_animal,cat purring,cat growling,image,dog howling > dog growling,,0.0,0.14151984126984127
+Freeze-ResNet18_Base_r8,same_animal,cat purring,cat growling,audio,cat hissing,,0.0,0.14151984126984127
+Freeze-ResNet18_Base_r8,related,dog howling,cat meowing,image,cat caterwauling > dog barking,,0.3333333333333333,0.14151984126984127
+Freeze-ResNet18_Base_r8,related,dog howling,cat meowing,audio,dog bow-wow > cat caterwauling,,0.3333333333333333,0.14151984126984127
+Freeze-ResNet18_Base_r8,related,"male speech, man speaking",male singing,image,yodelling,,0.0,0.14151984126984127
+Freeze-ResNet18_Base_r8,related,"male speech, man speaking",male singing,audio,"female speech, woman speaking > singing choir",,0.0,0.14151984126984127
+Freeze-ResNet18_Base_r8,related,"playing violin, fiddle",playing double bass,image,playing castanets > playing cello,,0.3333333333333333,0.14151984126984127
+Freeze-ResNet18_Base_r8,related,"playing violin, fiddle",playing double bass,audio,playing clarinet > playing cello,,0.3333333333333333,0.14151984126984127
+Freeze-ResNet18_Base_r8,related,raining,waterfall burbling,image,lighting firecrackers > stream burbling,,0.5,0.14151984126984127
+Freeze-ResNet18_Base_r8,related,raining,waterfall burbling,audio,stream burbling,,0.5,0.14151984126984127
+Freeze-ResNet18_Base_r8,related,thunder,fireworks banging,image,foghorn > lighting firecrackers,,0.25,0.14151984126984127
+Freeze-ResNet18_Base_r8,related,thunder,fireworks banging,audio,wind noise > firing cannon > lighting firecrackers,,0.25,0.14151984126984127
+Freeze-ResNet18_Base_r8,sound_alike,baby crying,cat caterwauling,image,people sobbing > people sneezing > dog growling > dog howling,,0.2,0.14151984126984127
+Freeze-ResNet18_Base_r8,sound_alike,baby crying,cat caterwauling,audio,people sobbing > cat meowing,,0.2,0.14151984126984127
+Freeze-ResNet18_Base_r8,sound_alike,raining,fire crackling,image,lighting firecrackers > strike lighter,,0.0,0.14151984126984127
+Freeze-ResNet18_Base_r8,sound_alike,raining,fire crackling,audio,wind rustling leaves > people eating,,0.0,0.14151984126984127
+Freeze-ResNet18_Base_r8,sound_alike,typing on computer keyboard,tap dancing,image,typing on typewriter > people shuffling,,0.3333333333333333,0.14151984126984127
+Freeze-ResNet18_Base_r8,sound_alike,typing on computer keyboard,tap dancing,audio,typing on typewriter > rope skipping,,0.3333333333333333,0.14151984126984127
+Freeze-ResNet18_Base_r8,unrelated_control,dog barking,playing piano,image,cat meowing > playing zither,,0.2,0.14151984126984127
+Freeze-ResNet18_Base_r8,unrelated_control,dog barking,playing piano,audio,dog bow-wow > dog howling > playing harp > playing zither,,0.2,0.14151984126984127
+Freeze-ResNet18_Base_r8,unrelated_control,train horning,frog croaking,image,civil defense siren > police radio chatter > people farting,,0.0,0.14151984126984127
+Freeze-ResNet18_Base_r8,unrelated_control,train horning,frog croaking,audio,"vehicle horn, car horn, honking > duck quacking",,0.0,0.14151984126984127
+LoRA-ResNet18-10Frozen_Base_r8,same_animal,dog barking,dog howling,image,cat caterwauling,,0.0,0.15603703703703703
+LoRA-ResNet18-10Frozen_Base_r8,same_animal,dog barking,dog howling,audio,dog bow-wow,,0.0,0.15603703703703703
+LoRA-ResNet18-10Frozen_Base_r8,same_animal,cat purring,cat growling,image,cat hissing > cat caterwauling,,0.3333333333333333,0.15603703703703703
+LoRA-ResNet18-10Frozen_Base_r8,same_animal,cat purring,cat growling,audio,chinchilla barking > cat hissing,,0.3333333333333333,0.15603703703703703
+LoRA-ResNet18-10Frozen_Base_r8,related,dog howling,cat meowing,image,cat caterwauling > dog barking > dog bow-wow,,0.25,0.15603703703703703
+LoRA-ResNet18-10Frozen_Base_r8,related,dog howling,cat meowing,audio,coyote howling > cat caterwauling,,0.25,0.15603703703703703
+LoRA-ResNet18-10Frozen_Base_r8,related,"male speech, man speaking",male singing,image,"yodelling > female speech, woman speaking",,0.25,0.15603703703703703
+LoRA-ResNet18-10Frozen_Base_r8,related,"male speech, man speaking",male singing,audio,"people shuffling > female speech, woman speaking > female singing",,0.25,0.15603703703703703
+LoRA-ResNet18-10Frozen_Base_r8,related,"playing violin, fiddle",playing double bass,image,playing castanets > playing cello,,0.3333333333333333,0.15603703703703703
+LoRA-ResNet18-10Frozen_Base_r8,related,"playing violin, fiddle",playing double bass,audio,playing clarinet > playing cello,,0.3333333333333333,0.15603703703703703
+LoRA-ResNet18-10Frozen_Base_r8,related,raining,waterfall burbling,image,lighting firecrackers > stream burbling,,0.5,0.15603703703703703
+LoRA-ResNet18-10Frozen_Base_r8,related,raining,waterfall burbling,audio,stream burbling,,0.5,0.15603703703703703
+LoRA-ResNet18-10Frozen_Base_r8,related,thunder,fireworks banging,image,raining > lighting firecrackers,,0.2,0.15603703703703703
+LoRA-ResNet18-10Frozen_Base_r8,related,thunder,fireworks banging,audio,ocean burbling > wind noise > firing cannon > lighting firecrackers,,0.2,0.15603703703703703
+LoRA-ResNet18-10Frozen_Base_r8,sound_alike,baby crying,cat caterwauling,image,people belly laughing > dog whimpering > people sneezing > dog barking,,0.0,0.15603703703703703
+LoRA-ResNet18-10Frozen_Base_r8,sound_alike,baby crying,cat caterwauling,audio,people sobbing > cat meowing,,0.0,0.15603703703703703
+LoRA-ResNet18-10Frozen_Base_r8,sound_alike,raining,fire crackling,image,lighting firecrackers > strike lighter,,0.0,0.15603703703703703
+LoRA-ResNet18-10Frozen_Base_r8,sound_alike,raining,fire crackling,audio,wind rustling leaves > mouse pattering,,0.0,0.15603703703703703
+LoRA-ResNet18-10Frozen_Base_r8,sound_alike,typing on computer keyboard,tap dancing,image,typing on typewriter > door slamming > rope skipping,,0.5,0.15603703703703703
+LoRA-ResNet18-10Frozen_Base_r8,sound_alike,typing on computer keyboard,tap dancing,audio,typing on typewriter > popping popcorn > rope skipping,,0.5,0.15603703703703703
+LoRA-ResNet18-10Frozen_Base_r8,unrelated_control,dog barking,playing piano,image,cat caterwauling > cat meowing > playing zither > playing hammond organ,,0.0,0.15603703703703703
+LoRA-ResNet18-10Frozen_Base_r8,unrelated_control,dog barking,playing piano,audio,"dog bow-wow > playing steel guitar, slide guitar",,0.0,0.15603703703703703
+LoRA-ResNet18-10Frozen_Base_r8,unrelated_control,train horning,frog croaking,image,roller coaster running > wind rustling leaves > people farting,,0.0,0.15603703703703703
+LoRA-ResNet18-10Frozen_Base_r8,unrelated_control,train horning,frog croaking,audio,"railroad car, train wagon > vehicle horn, car horn, honking > duck quacking",,0.0,0.15603703703703703
+LoRA-ResNet18-r16_Base_x2InfoNCE,same_animal,dog barking,dog howling,image,cat meowing > cat caterwauling,,0.0,0.11427910052910051
+LoRA-ResNet18-r16_Base_x2InfoNCE,same_animal,dog barking,dog howling,audio,dog bow-wow,,0.0,0.11427910052910051
+LoRA-ResNet18-r16_Base_x2InfoNCE,same_animal,cat purring,cat growling,image,ferret dooking > dog growling,,0.0,0.11427910052910051
+LoRA-ResNet18-r16_Base_x2InfoNCE,same_animal,cat purring,cat growling,audio,chinchilla barking > cat hissing,,0.0,0.11427910052910051
+LoRA-ResNet18-r16_Base_x2InfoNCE,related,dog howling,cat meowing,image,dog barking,,0.0,0.11427910052910051
+LoRA-ResNet18-r16_Base_x2InfoNCE,related,dog howling,cat meowing,audio,cat caterwauling,,0.0,0.11427910052910051
+LoRA-ResNet18-r16_Base_x2InfoNCE,related,"male speech, man speaking",male singing,image,"female speech, woman speaking",,0.5,0.11427910052910051
+LoRA-ResNet18-r16_Base_x2InfoNCE,related,"male speech, man speaking",male singing,audio,"female speech, woman speaking > female singing",,0.5,0.11427910052910051
+LoRA-ResNet18-r16_Base_x2InfoNCE,related,"playing violin, fiddle",playing double bass,image,playing clarinet > playing cello,,1.0,0.11427910052910051
+LoRA-ResNet18-r16_Base_x2InfoNCE,related,"playing violin, fiddle",playing double bass,audio,playing clarinet > playing cello,,1.0,0.11427910052910051
+LoRA-ResNet18-r16_Base_x2InfoNCE,related,raining,waterfall burbling,image,lighting firecrackers > stream burbling,,0.5,0.11427910052910051
+LoRA-ResNet18-r16_Base_x2InfoNCE,related,raining,waterfall burbling,audio,stream burbling,,0.5,0.11427910052910051
+LoRA-ResNet18-r16_Base_x2InfoNCE,related,thunder,fireworks banging,image,foghorn > playing gong,,0.0,0.11427910052910051
+LoRA-ResNet18-r16_Base_x2InfoNCE,related,thunder,fireworks banging,audio,wind noise > lighting firecrackers,,0.0,0.11427910052910051
+LoRA-ResNet18-r16_Base_x2InfoNCE,sound_alike,baby crying,cat caterwauling,image,people sneezing > dog howling > dog barking,,0.0,0.11427910052910051
+LoRA-ResNet18-r16_Base_x2InfoNCE,sound_alike,baby crying,cat caterwauling,audio,people sobbing > cat meowing,,0.0,0.11427910052910051
+LoRA-ResNet18-r16_Base_x2InfoNCE,sound_alike,raining,fire crackling,image,lighting firecrackers > strike lighter > people eating,,0.0,0.11427910052910051
+LoRA-ResNet18-r16_Base_x2InfoNCE,sound_alike,raining,fire crackling,audio,waterfall burbling > wind rustling leaves > mouse pattering,,0.0,0.11427910052910051
+LoRA-ResNet18-r16_Base_x2InfoNCE,sound_alike,typing on computer keyboard,tap dancing,image,typing on typewriter > door slamming > skateboarding,,0.2,0.11427910052910051
+LoRA-ResNet18-r16_Base_x2InfoNCE,sound_alike,typing on computer keyboard,tap dancing,audio,typing on typewriter > hammering nails > rope skipping,,0.2,0.11427910052910051
+LoRA-ResNet18-r16_Base_x2InfoNCE,unrelated_control,dog barking,playing piano,image,cat meowing > mouse squeaking > church bell ringing > playing zither,,0.16666666666666666,0.11427910052910051
+LoRA-ResNet18-r16_Base_x2InfoNCE,unrelated_control,dog barking,playing piano,audio,"dog bow-wow > playing zither > playing steel guitar, slide guitar",,0.16666666666666666,0.11427910052910051
+LoRA-ResNet18-r16_Base_x2InfoNCE,unrelated_control,train horning,frog croaking,image,"railroad car, train wagon > civil defense siren > vehicle horn, car horn, honking > lighting firecrackers > people farting",,0.3333333333333333,0.11427910052910051
+LoRA-ResNet18-r16_Base_x2InfoNCE,unrelated_control,train horning,frog croaking,audio,"railroad car, train wagon > vehicle horn, car horn, honking > duck quacking",,0.3333333333333333,0.11427910052910051
+LoRA-ResNet18-r16_Base_x2InfoNCE_512dim,same_animal,dog barking,dog howling,image,cat caterwauling,,0.0,0.13126984126984126
+LoRA-ResNet18-r16_Base_x2InfoNCE_512dim,same_animal,dog barking,dog howling,audio,dog bow-wow,,0.0,0.13126984126984126
+LoRA-ResNet18-r16_Base_x2InfoNCE_512dim,same_animal,cat purring,cat growling,image,ferret dooking > dog growling,,0.3333333333333333,0.13126984126984126
+LoRA-ResNet18-r16_Base_x2InfoNCE_512dim,same_animal,cat purring,cat growling,audio,dog growling > cat hissing,,0.3333333333333333,0.13126984126984126
+LoRA-ResNet18-r16_Base_x2InfoNCE_512dim,related,dog howling,cat meowing,image,dog barking,,0.0,0.13126984126984126
+LoRA-ResNet18-r16_Base_x2InfoNCE_512dim,related,dog howling,cat meowing,audio,cat caterwauling,,0.0,0.13126984126984126
+LoRA-ResNet18-r16_Base_x2InfoNCE_512dim,related,"male speech, man speaking",male singing,image,yodelling > child singing,,0.0,0.13126984126984126
+LoRA-ResNet18-r16_Base_x2InfoNCE_512dim,related,"male speech, man speaking",male singing,audio,"female speech, woman speaking > singing choir",,0.0,0.13126984126984126
+LoRA-ResNet18-r16_Base_x2InfoNCE_512dim,related,"playing violin, fiddle",playing double bass,image,playing clarinet > playing cello,,1.0,0.13126984126984126
+LoRA-ResNet18-r16_Base_x2InfoNCE_512dim,related,"playing violin, fiddle",playing double bass,audio,playing clarinet > playing cello,,1.0,0.13126984126984126
+LoRA-ResNet18-r16_Base_x2InfoNCE_512dim,related,raining,waterfall burbling,image,lighting firecrackers > stream burbling,,0.5,0.13126984126984126
+LoRA-ResNet18-r16_Base_x2InfoNCE_512dim,related,raining,waterfall burbling,audio,stream burbling,,0.5,0.13126984126984126
+LoRA-ResNet18-r16_Base_x2InfoNCE_512dim,related,thunder,fireworks banging,image,volcano explosion > foghorn > lighting firecrackers > playing gong,,0.16666666666666666,0.13126984126984126
+LoRA-ResNet18-r16_Base_x2InfoNCE_512dim,related,thunder,fireworks banging,audio,wind noise > missile launch > lighting firecrackers,,0.16666666666666666,0.13126984126984126
+LoRA-ResNet18-r16_Base_x2InfoNCE_512dim,sound_alike,baby crying,cat caterwauling,image,people coughing > people sneezing > cat meowing > dog barking,,0.2,0.13126984126984126
+LoRA-ResNet18-r16_Base_x2InfoNCE_512dim,sound_alike,baby crying,cat caterwauling,audio,people sobbing > cat meowing,,0.2,0.13126984126984126
+LoRA-ResNet18-r16_Base_x2InfoNCE_512dim,sound_alike,raining,fire crackling,image,lighting firecrackers > thunder > police radio chatter,,0.0,0.13126984126984126
+LoRA-ResNet18-r16_Base_x2InfoNCE_512dim,sound_alike,raining,fire crackling,audio,wind rustling leaves > people eating,,0.0,0.13126984126984126
+LoRA-ResNet18-r16_Base_x2InfoNCE_512dim,sound_alike,typing on computer keyboard,tap dancing,image,typing on typewriter > door slamming > rope skipping,,0.5,0.13126984126984126
+LoRA-ResNet18-r16_Base_x2InfoNCE_512dim,sound_alike,typing on computer keyboard,tap dancing,audio,typing on typewriter > hammering nails > rope skipping,,0.5,0.13126984126984126
+LoRA-ResNet18-r16_Base_x2InfoNCE_512dim,unrelated_control,dog barking,playing piano,image,cat caterwauling > cat meowing > playing zither > playing theremin,,0.0,0.13126984126984126
+LoRA-ResNet18-r16_Base_x2InfoNCE_512dim,unrelated_control,dog barking,playing piano,audio,"dog bow-wow > people farting > playing vibraphone > playing steel guitar, slide guitar",,0.0,0.13126984126984126
+LoRA-ResNet18-r16_Base_x2InfoNCE_512dim,unrelated_control,train horning,frog croaking,image,"railroad car, train wagon > civil defense siren > foghorn > duck quacking > people farting",,0.2857142857142857,0.13126984126984126
+LoRA-ResNet18-r16_Base_x2InfoNCE_512dim,unrelated_control,train horning,frog croaking,audio,"railroad car, train wagon > vehicle horn, car horn, honking > mosquito buzzing > duck quacking",,0.2857142857142857,0.13126984126984126
+LoRA-ResNet18-r4_Base_x2InfoNCE,same_animal,dog barking,dog howling,image,cat caterwauling,,0.0,0.12368253968253967
+LoRA-ResNet18-r4_Base_x2InfoNCE,same_animal,dog barking,dog howling,audio,dog bow-wow,,0.0,0.12368253968253967
+LoRA-ResNet18-r4_Base_x2InfoNCE,same_animal,cat purring,cat growling,image,ferret dooking > dog growling,,0.3333333333333333,0.12368253968253967
+LoRA-ResNet18-r4_Base_x2InfoNCE,same_animal,cat purring,cat growling,audio,dog growling > cat hissing,,0.3333333333333333,0.12368253968253967
+LoRA-ResNet18-r4_Base_x2InfoNCE,related,dog howling,cat meowing,image,dog barking > dog bow-wow,,0.3333333333333333,0.12368253968253967
+LoRA-ResNet18-r4_Base_x2InfoNCE,related,dog howling,cat meowing,audio,dog bow-wow > cat caterwauling,,0.3333333333333333,0.12368253968253967
+LoRA-ResNet18-r4_Base_x2InfoNCE,related,"male speech, man speaking",male singing,image,"yodelling > female speech, woman speaking",,0.3333333333333333,0.12368253968253967
+LoRA-ResNet18-r4_Base_x2InfoNCE,related,"male speech, man speaking",male singing,audio,"female speech, woman speaking > female singing",,0.3333333333333333,0.12368253968253967
+LoRA-ResNet18-r4_Base_x2InfoNCE,related,"playing violin, fiddle",playing double bass,image,playing clarinet > playing cello,,1.0,0.12368253968253967
+LoRA-ResNet18-r4_Base_x2InfoNCE,related,"playing violin, fiddle",playing double bass,audio,playing clarinet > playing cello,,1.0,0.12368253968253967
+LoRA-ResNet18-r4_Base_x2InfoNCE,related,raining,waterfall burbling,image,lighting firecrackers > stream burbling,,0.5,0.12368253968253967
+LoRA-ResNet18-r4_Base_x2InfoNCE,related,raining,waterfall burbling,audio,stream burbling,,0.5,0.12368253968253967
+LoRA-ResNet18-r4_Base_x2InfoNCE,related,thunder,fireworks banging,image,foghorn > volcano explosion > playing gong,,0.0,0.12368253968253967
+LoRA-ResNet18-r4_Base_x2InfoNCE,related,thunder,fireworks banging,audio,ocean burbling > wind noise > lighting firecrackers,,0.0,0.12368253968253967
+LoRA-ResNet18-r4_Base_x2InfoNCE,sound_alike,baby crying,cat caterwauling,image,dog whimpering > people sneezing > ferret dooking > dog barking,,0.0,0.12368253968253967
+LoRA-ResNet18-r4_Base_x2InfoNCE,sound_alike,baby crying,cat caterwauling,audio,people sobbing > cat meowing,,0.0,0.12368253968253967
+LoRA-ResNet18-r4_Base_x2InfoNCE,sound_alike,raining,fire crackling,image,lighting firecrackers > strike lighter,,0.0,0.12368253968253967
+LoRA-ResNet18-r4_Base_x2InfoNCE,sound_alike,raining,fire crackling,audio,wind rustling leaves > mouse pattering,,0.0,0.12368253968253967
+LoRA-ResNet18-r4_Base_x2InfoNCE,sound_alike,typing on computer keyboard,tap dancing,image,typing on typewriter > writing on blackboard with chalk > rope skipping,,0.5,0.12368253968253967
+LoRA-ResNet18-r4_Base_x2InfoNCE,sound_alike,typing on computer keyboard,tap dancing,audio,typing on typewriter > people finger snapping > rope skipping,,0.5,0.12368253968253967
+LoRA-ResNet18-r4_Base_x2InfoNCE,unrelated_control,dog barking,playing piano,image,dog howling > dog bow-wow > playing zither > playing theremin,,0.6,0.12368253968253967
+LoRA-ResNet18-r4_Base_x2InfoNCE,unrelated_control,dog barking,playing piano,audio,"dog bow-wow > dog howling > playing zither > playing steel guitar, slide guitar",,0.6,0.12368253968253967
+LoRA-ResNet18-r4_Base_x2InfoNCE,unrelated_control,train horning,frog croaking,image,"train whistling > civil defense siren > vehicle horn, car horn, honking > foghorn > duck quacking > people farting",,0.25,0.12368253968253967
+LoRA-ResNet18-r4_Base_x2InfoNCE,unrelated_control,train horning,frog croaking,audio,"railroad car, train wagon > vehicle horn, car horn, honking > mosquito buzzing > duck quacking",,0.25,0.12368253968253967
+LoRA-ResNet18-r4_Base_x2InfoNCE_512dim,same_animal,dog barking,dog howling,image,dog bow-wow,,1.0,0.10116137566137565
+LoRA-ResNet18-r4_Base_x2InfoNCE_512dim,same_animal,dog barking,dog howling,audio,dog bow-wow,,1.0,0.10116137566137565
+LoRA-ResNet18-r4_Base_x2InfoNCE_512dim,same_animal,cat purring,cat growling,image,ferret dooking > cat caterwauling > dog growling,,0.0,0.10116137566137565
+LoRA-ResNet18-r4_Base_x2InfoNCE_512dim,same_animal,cat purring,cat growling,audio,chinchilla barking > cat hissing,,0.0,0.10116137566137565
+LoRA-ResNet18-r4_Base_x2InfoNCE_512dim,related,dog howling,cat meowing,image,dog barking > dog bow-wow,,0.0,0.10116137566137565
+LoRA-ResNet18-r4_Base_x2InfoNCE_512dim,related,dog howling,cat meowing,audio,cat caterwauling,,0.0,0.10116137566137565
+LoRA-ResNet18-r4_Base_x2InfoNCE_512dim,related,"male speech, man speaking",male singing,image,yodelling > child singing,,0.0,0.10116137566137565
+LoRA-ResNet18-r4_Base_x2InfoNCE_512dim,related,"male speech, man speaking",male singing,audio,"rapping > female speech, woman speaking > female singing",,0.0,0.10116137566137565
+LoRA-ResNet18-r4_Base_x2InfoNCE_512dim,related,"playing violin, fiddle",playing double bass,image,playing clarinet > playing cello,,1.0,0.10116137566137565
+LoRA-ResNet18-r4_Base_x2InfoNCE_512dim,related,"playing violin, fiddle",playing double bass,audio,playing clarinet > playing cello,,1.0,0.10116137566137565
+LoRA-ResNet18-r4_Base_x2InfoNCE_512dim,related,raining,waterfall burbling,image,lighting firecrackers > crow cawing > stream burbling,,0.3333333333333333,0.10116137566137565
+LoRA-ResNet18-r4_Base_x2InfoNCE_512dim,related,raining,waterfall burbling,audio,stream burbling,,0.3333333333333333,0.10116137566137565
+LoRA-ResNet18-r4_Base_x2InfoNCE_512dim,related,thunder,fireworks banging,image,foghorn > playing gong,,0.0,0.10116137566137565
+LoRA-ResNet18-r4_Base_x2InfoNCE_512dim,related,thunder,fireworks banging,audio,wind noise > firing cannon > lighting firecrackers,,0.0,0.10116137566137565
+LoRA-ResNet18-r4_Base_x2InfoNCE_512dim,sound_alike,baby crying,cat caterwauling,image,dog whimpering > people sneezing > cat growling > dog barking,,0.0,0.10116137566137565
+LoRA-ResNet18-r4_Base_x2InfoNCE_512dim,sound_alike,baby crying,cat caterwauling,audio,people sobbing > cat meowing,,0.0,0.10116137566137565
+LoRA-ResNet18-r4_Base_x2InfoNCE_512dim,sound_alike,raining,fire crackling,image,lighting firecrackers > bird squawking > running electric fan,,0.0,0.10116137566137565
+LoRA-ResNet18-r4_Base_x2InfoNCE_512dim,sound_alike,raining,fire crackling,audio,stream burbling > wind rustling leaves > people eating,,0.0,0.10116137566137565
+LoRA-ResNet18-r4_Base_x2InfoNCE_512dim,sound_alike,typing on computer keyboard,tap dancing,image,typing on typewriter > cell phone buzzing > playing vibraphone > rope skipping > playing squash,,0.3333333333333333,0.10116137566137565
+LoRA-ResNet18-r4_Base_x2InfoNCE_512dim,sound_alike,typing on computer keyboard,tap dancing,audio,typing on typewriter > hammering nails > rope skipping,,0.3333333333333333,0.10116137566137565
+LoRA-ResNet18-r4_Base_x2InfoNCE_512dim,unrelated_control,dog barking,playing piano,image,dog bow-wow > dog howling > mouse squeaking > playing zither > playing theremin,,0.14285714285714285,0.10116137566137565
+LoRA-ResNet18-r4_Base_x2InfoNCE_512dim,unrelated_control,dog barking,playing piano,audio,dog bow-wow > people farting > playing vibraphone,,0.14285714285714285,0.10116137566137565
+LoRA-ResNet18-r4_Base_x2InfoNCE_512dim,unrelated_control,train horning,frog croaking,image,"railroad car, train wagon > roller coaster running > civil defense siren > foghorn > fly, housefly buzzing",,0.0,0.10116137566137565
+LoRA-ResNet18-r4_Base_x2InfoNCE_512dim,unrelated_control,train horning,frog croaking,audio,"vehicle horn, car horn, honking > mosquito buzzing > duck quacking",,0.0,0.10116137566137565
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE,same_animal,dog barking,dog howling,image,cat caterwauling > dog growling,,0.0,0.13829232804232802
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE,same_animal,dog barking,dog howling,audio,dog bow-wow,,0.0,0.13829232804232802
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE,same_animal,cat purring,cat growling,image,cat hissing > dog growling,,0.5,0.13829232804232802
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE,same_animal,cat purring,cat growling,audio,cat hissing,,0.5,0.13829232804232802
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE,related,dog howling,cat meowing,image,dog growling > cat caterwauling > dog barking > mouse pattering,,0.2,0.13829232804232802
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE,related,dog howling,cat meowing,audio,dog bow-wow > cat caterwauling,,0.2,0.13829232804232802
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE,related,"male speech, man speaking",male singing,image,"female speech, woman speaking",,0.3333333333333333,0.13829232804232802
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE,related,"male speech, man speaking",male singing,audio,"people shuffling > female speech, woman speaking > singing choir",,0.3333333333333333,0.13829232804232802
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE,related,"playing violin, fiddle",playing double bass,image,playing flute > playing cello,,0.3333333333333333,0.13829232804232802
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE,related,"playing violin, fiddle",playing double bass,audio,playing clarinet > playing cello,,0.3333333333333333,0.13829232804232802
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE,related,raining,waterfall burbling,image,lighting firecrackers > wind rustling leaves > stream burbling,,0.3333333333333333,0.13829232804232802
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE,related,raining,waterfall burbling,audio,stream burbling,,0.3333333333333333,0.13829232804232802
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE,related,thunder,fireworks banging,image,foghorn > lighting firecrackers,,0.3333333333333333,0.13829232804232802
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE,related,thunder,fireworks banging,audio,wind noise > lighting firecrackers,,0.3333333333333333,0.13829232804232802
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE,sound_alike,baby crying,cat caterwauling,image,people sneezing > dog growling > dog howling,,0.0,0.13829232804232802
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE,sound_alike,baby crying,cat caterwauling,audio,people sobbing > cat meowing,,0.0,0.13829232804232802
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE,sound_alike,raining,fire crackling,image,lighting firecrackers > strike lighter,,0.0,0.13829232804232802
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE,sound_alike,raining,fire crackling,audio,wind rustling leaves > people eating,,0.0,0.13829232804232802
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE,sound_alike,typing on computer keyboard,tap dancing,image,typing on typewriter > door slamming > rope skipping > people shuffling,,0.4,0.13829232804232802
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE,sound_alike,typing on computer keyboard,tap dancing,audio,typing on typewriter > hammering nails > rope skipping,,0.4,0.13829232804232802
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE,unrelated_control,dog barking,playing piano,image,cat caterwauling > cat meowing > mouse squeaking > playing flute > playing zither,,0.0,0.13829232804232802
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE,unrelated_control,dog barking,playing piano,audio,"dog bow-wow > dog howling > playing steel guitar, slide guitar",,0.0,0.13829232804232802
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE,unrelated_control,train horning,frog croaking,image,"railroad car, train wagon > ice cream truck, ice cream van > police radio chatter > people farting",,0.16666666666666666,0.13829232804232802
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE,unrelated_control,train horning,frog croaking,audio,"railroad car, train wagon > vehicle horn, car horn, honking > people burping",,0.16666666666666666,0.13829232804232802
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE_512dim,same_animal,dog barking,dog howling,image,cat caterwauling > dog growling,,0.3333333333333333,0.15296428571428572
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE_512dim,same_animal,dog barking,dog howling,audio,dog bow-wow > cat caterwauling,,0.3333333333333333,0.15296428571428572
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE_512dim,same_animal,cat purring,cat growling,image,cat hissing > dog growling,,0.3333333333333333,0.15296428571428572
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE_512dim,same_animal,cat purring,cat growling,audio,chinchilla barking > cat hissing,,0.3333333333333333,0.15296428571428572
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE_512dim,related,dog howling,cat meowing,image,dog growling > dog barking > dog bow-wow,,0.0,0.15296428571428572
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE_512dim,related,dog howling,cat meowing,audio,cat caterwauling,,0.0,0.15296428571428572
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE_512dim,related,"male speech, man speaking",male singing,image,"beat boxing > female speech, woman speaking",,0.0,0.15296428571428572
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE_512dim,related,"male speech, man speaking",male singing,audio,people battle cry > female singing,,0.0,0.15296428571428572
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE_512dim,related,"playing violin, fiddle",playing double bass,image,playing flute > playing cello,,0.3333333333333333,0.15296428571428572
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE_512dim,related,"playing violin, fiddle",playing double bass,audio,playing clarinet > playing cello,,0.3333333333333333,0.15296428571428572
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE_512dim,related,raining,waterfall burbling,image,wind noise > stream burbling,,0.5,0.15296428571428572
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE_512dim,related,raining,waterfall burbling,audio,stream burbling,,0.5,0.15296428571428572
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE_512dim,related,thunder,fireworks banging,image,foghorn > volcano explosion > lighting firecrackers,,0.2,0.15296428571428572
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE_512dim,related,thunder,fireworks banging,audio,wind noise > firing cannon > lighting firecrackers,,0.2,0.15296428571428572
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE_512dim,sound_alike,baby crying,cat caterwauling,image,people coughing > people sneezing > dog growling > dog barking,,0.0,0.15296428571428572
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE_512dim,sound_alike,baby crying,cat caterwauling,audio,people sobbing > cat meowing,,0.0,0.15296428571428572
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE_512dim,sound_alike,raining,fire crackling,image,wind noise > wind rustling leaves > strike lighter,,0.2,0.15296428571428572
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE_512dim,sound_alike,raining,fire crackling,audio,wind rustling leaves > mouse pattering > people eating,,0.2,0.15296428571428572
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE_512dim,sound_alike,typing on computer keyboard,tap dancing,image,typing on typewriter > bouncing on trampoline > people shuffling,,0.2,0.15296428571428572
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE_512dim,sound_alike,typing on computer keyboard,tap dancing,audio,typing on typewriter > popping popcorn > playing table tennis,,0.2,0.15296428571428572
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE_512dim,unrelated_control,dog barking,playing piano,image,cat caterwauling > cat meowing > mouse squeaking > playing zither,,0.14285714285714285,0.15296428571428572
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE_512dim,unrelated_control,dog barking,playing piano,audio,"dog bow-wow > people farting > playing zither > playing steel guitar, slide guitar",,0.14285714285714285,0.15296428571428572
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE_512dim,unrelated_control,train horning,frog croaking,image,"roller coaster running > vehicle horn, car horn, honking > foghorn > people farting",,0.4,0.15296428571428572
+LoRA-ResNet18-r8-10Frozen_Base_x2InfoNCE_512dim,unrelated_control,train horning,frog croaking,audio,"vehicle horn, car horn, honking > duck quacking > people farting",,0.4,0.15296428571428572
+LoRA-ResNet18-r8_Base_x2InfoNCE,same_animal,dog barking,dog howling,image,cat caterwauling,,0.0,0.07503571428571429
+LoRA-ResNet18-r8_Base_x2InfoNCE,same_animal,dog barking,dog howling,audio,dog bow-wow > coyote howling,,0.0,0.07503571428571429
+LoRA-ResNet18-r8_Base_x2InfoNCE,same_animal,cat purring,cat growling,image,ferret dooking > dog growling,,0.0,0.07503571428571429
+LoRA-ResNet18-r8_Base_x2InfoNCE,same_animal,cat purring,cat growling,audio,mouse pattering > chinchilla barking > cat hissing,,0.0,0.07503571428571429
+LoRA-ResNet18-r8_Base_x2InfoNCE,related,dog howling,cat meowing,image,dog bow-wow > dog barking,,0.0,0.07503571428571429
+LoRA-ResNet18-r8_Base_x2InfoNCE,related,dog howling,cat meowing,audio,cat caterwauling,,0.0,0.07503571428571429
+LoRA-ResNet18-r8_Base_x2InfoNCE,related,"male speech, man speaking",male singing,image,"yodelling > female speech, woman speaking",,0.3333333333333333,0.07503571428571429
+LoRA-ResNet18-r8_Base_x2InfoNCE,related,"male speech, man speaking",male singing,audio,"female speech, woman speaking > singing choir",,0.3333333333333333,0.07503571428571429
+LoRA-ResNet18-r8_Base_x2InfoNCE,related,"playing violin, fiddle",playing double bass,image,playing clarinet > people whistling > playing cornet > playing guiro,,0.2,0.07503571428571429
+LoRA-ResNet18-r8_Base_x2InfoNCE,related,"playing violin, fiddle",playing double bass,audio,playing clarinet > playing cello,,0.2,0.07503571428571429
+LoRA-ResNet18-r8_Base_x2InfoNCE,related,raining,waterfall burbling,image,lighting firecrackers > machine gun shooting > stream burbling,,0.3333333333333333,0.07503571428571429
+LoRA-ResNet18-r8_Base_x2InfoNCE,related,raining,waterfall burbling,audio,stream burbling,,0.3333333333333333,0.07503571428571429
+LoRA-ResNet18-r8_Base_x2InfoNCE,related,thunder,fireworks banging,image,foghorn > strike lighter,,0.0,0.07503571428571429
+LoRA-ResNet18-r8_Base_x2InfoNCE,related,thunder,fireworks banging,audio,wind noise > machine gun shooting,,0.0,0.07503571428571429
+LoRA-ResNet18-r8_Base_x2InfoNCE,sound_alike,baby crying,cat caterwauling,image,people sneezing > dog growling > dog bow-wow > dog barking,,0.0,0.07503571428571429
+LoRA-ResNet18-r8_Base_x2InfoNCE,sound_alike,baby crying,cat caterwauling,audio,people sobbing > cat meowing,,0.0,0.07503571428571429
+LoRA-ResNet18-r8_Base_x2InfoNCE,sound_alike,raining,fire crackling,image,machine gun shooting > thunder > wind rustling leaves > playing gong > running electric fan,,0.14285714285714285,0.07503571428571429
+LoRA-ResNet18-r8_Base_x2InfoNCE,sound_alike,raining,fire crackling,audio,wind rustling leaves > printer printing > people eating,,0.14285714285714285,0.07503571428571429
+LoRA-ResNet18-r8_Base_x2InfoNCE,sound_alike,typing on computer keyboard,tap dancing,image,mouse clicking > cell phone buzzing > playing squash,,0.0,0.07503571428571429
+LoRA-ResNet18-r8_Base_x2InfoNCE,sound_alike,typing on computer keyboard,tap dancing,audio,typing on typewriter > chopping wood,,0.0,0.07503571428571429
+LoRA-ResNet18-r8_Base_x2InfoNCE,unrelated_control,dog barking,playing piano,image,cat meowing > playing zither > playing theremin > playing timpani,,0.14285714285714285,0.07503571428571429
+LoRA-ResNet18-r8_Base_x2InfoNCE,unrelated_control,dog barking,playing piano,audio,dog bow-wow > people burping > playing vibraphone > playing zither,,0.14285714285714285,0.07503571428571429
+LoRA-ResNet18-r8_Base_x2InfoNCE,unrelated_control,train horning,frog croaking,image,"railroad car, train wagon > air horn > civil defense siren > fire crackling > playing gong",,0.0,0.07503571428571429
+LoRA-ResNet18-r8_Base_x2InfoNCE,unrelated_control,train horning,frog croaking,audio,"vehicle horn, car horn, honking > horse neighing > people burping",,0.0,0.07503571428571429
+LoRA-ResNet18-r8_Base_x2InfoNCE_512dim,same_animal,dog barking,dog howling,image,cat caterwauling > dog bow-wow,,0.3333333333333333,0.11177128427128427
+LoRA-ResNet18-r8_Base_x2InfoNCE_512dim,same_animal,dog barking,dog howling,audio,dog bow-wow > dog whimpering,,0.3333333333333333,0.11177128427128427
+LoRA-ResNet18-r8_Base_x2InfoNCE_512dim,same_animal,cat purring,cat growling,image,ferret dooking > dog growling,,0.0,0.11177128427128427
+LoRA-ResNet18-r8_Base_x2InfoNCE_512dim,same_animal,cat purring,cat growling,audio,chinchilla barking > cat hissing,,0.0,0.11177128427128427
+LoRA-ResNet18-r8_Base_x2InfoNCE_512dim,related,dog howling,cat meowing,image,dog bow-wow > dog barking,,0.0,0.11177128427128427
+LoRA-ResNet18-r8_Base_x2InfoNCE_512dim,related,dog howling,cat meowing,audio,cat caterwauling,,0.0,0.11177128427128427
+LoRA-ResNet18-r8_Base_x2InfoNCE_512dim,related,"male speech, man speaking",male singing,image,"yodelling > female speech, woman speaking",,0.3333333333333333,0.11177128427128427
+LoRA-ResNet18-r8_Base_x2InfoNCE_512dim,related,"male speech, man speaking",male singing,audio,"female speech, woman speaking > female singing",,0.3333333333333333,0.11177128427128427
+LoRA-ResNet18-r8_Base_x2InfoNCE_512dim,related,"playing violin, fiddle",playing double bass,image,playing trombone > playing erhu,,0.0,0.11177128427128427
+LoRA-ResNet18-r8_Base_x2InfoNCE_512dim,related,"playing violin, fiddle",playing double bass,audio,playing clarinet > playing cello,,0.0,0.11177128427128427
+LoRA-ResNet18-r8_Base_x2InfoNCE_512dim,related,raining,waterfall burbling,image,lighting firecrackers > stream burbling,,0.5,0.11177128427128427
+LoRA-ResNet18-r8_Base_x2InfoNCE_512dim,related,raining,waterfall burbling,audio,stream burbling,,0.5,0.11177128427128427
+LoRA-ResNet18-r8_Base_x2InfoNCE_512dim,related,thunder,fireworks banging,image,foghorn > lighting firecrackers,,0.2,0.11177128427128427
+LoRA-ResNet18-r8_Base_x2InfoNCE_512dim,related,thunder,fireworks banging,audio,ocean burbling > wind noise > firing cannon > lighting firecrackers,,0.2,0.11177128427128427
+LoRA-ResNet18-r8_Base_x2InfoNCE_512dim,sound_alike,baby crying,cat caterwauling,image,people sneezing > cat growling > dog howling > dog barking,,0.0,0.11177128427128427
+LoRA-ResNet18-r8_Base_x2InfoNCE_512dim,sound_alike,baby crying,cat caterwauling,audio,people sobbing > cat meowing,,0.0,0.11177128427128427
+LoRA-ResNet18-r8_Base_x2InfoNCE_512dim,sound_alike,raining,fire crackling,image,lighting firecrackers > strike lighter,,0.0,0.11177128427128427
+LoRA-ResNet18-r8_Base_x2InfoNCE_512dim,sound_alike,raining,fire crackling,audio,wind rustling leaves > people eating,,0.0,0.11177128427128427
+LoRA-ResNet18-r8_Base_x2InfoNCE_512dim,sound_alike,typing on computer keyboard,tap dancing,image,typing on typewriter > playing vibraphone > rope skipping,,0.2,0.11177128427128427
+LoRA-ResNet18-r8_Base_x2InfoNCE_512dim,sound_alike,typing on computer keyboard,tap dancing,audio,typing on typewriter > popping popcorn > hammering nails,,0.2,0.11177128427128427
+LoRA-ResNet18-r8_Base_x2InfoNCE_512dim,unrelated_control,dog barking,playing piano,image,cat meowing > mouse squeaking > playing zither > playing theremin,,0.16666666666666666,0.11177128427128427
+LoRA-ResNet18-r8_Base_x2InfoNCE_512dim,unrelated_control,dog barking,playing piano,audio,"dog bow-wow > playing zither > playing steel guitar, slide guitar",,0.16666666666666666,0.11177128427128427
+LoRA-ResNet18-r8_Base_x2InfoNCE_512dim,unrelated_control,train horning,frog croaking,image,driving buses > civil defense siren > people farting,,0.0,0.11177128427128427
+LoRA-ResNet18-r8_Base_x2InfoNCE_512dim,unrelated_control,train horning,frog croaking,audio,"vehicle horn, car horn, honking > mosquito buzzing > duck quacking",,0.0,0.11177128427128427
+LoRA-ResNet18_Base_r8,same_animal,dog barking,dog howling,image,cat caterwauling,,0.0,0.12666810966810965
+LoRA-ResNet18_Base_r8,same_animal,dog barking,dog howling,audio,dog bow-wow > coyote howling,,0.0,0.12666810966810965
+LoRA-ResNet18_Base_r8,same_animal,cat purring,cat growling,image,cat hissing > dog growling,,0.5,0.12666810966810965
+LoRA-ResNet18_Base_r8,same_animal,cat purring,cat growling,audio,cat hissing,,0.5,0.12666810966810965
+LoRA-ResNet18_Base_r8,related,dog howling,cat meowing,image,dog barking,,0.0,0.12666810966810965
+LoRA-ResNet18_Base_r8,related,dog howling,cat meowing,audio,cat caterwauling,,0.0,0.12666810966810965
+LoRA-ResNet18_Base_r8,related,"male speech, man speaking",male singing,image,"female speech, woman speaking",,0.5,0.12666810966810965
+LoRA-ResNet18_Base_r8,related,"male speech, man speaking",male singing,audio,"female speech, woman speaking > female singing",,0.5,0.12666810966810965
+LoRA-ResNet18_Base_r8,related,"playing violin, fiddle",playing double bass,image,playing clarinet > playing cello,,0.6666666666666666,0.12666810966810965
+LoRA-ResNet18_Base_r8,related,"playing violin, fiddle",playing double bass,audio,playing clarinet > playing saxophone > playing cello,,0.6666666666666666,0.12666810966810965
+LoRA-ResNet18_Base_r8,related,raining,waterfall burbling,image,lighting firecrackers > stream burbling,,0.3333333333333333,0.12666810966810965
+LoRA-ResNet18_Base_r8,related,raining,waterfall burbling,audio,wind rustling leaves > stream burbling,,0.3333333333333333,0.12666810966810965
+LoRA-ResNet18_Base_r8,related,thunder,fireworks banging,image,missile launch > strike lighter,,0.0,0.12666810966810965
+LoRA-ResNet18_Base_r8,related,thunder,fireworks banging,audio,ocean burbling > wind noise > lighting firecrackers,,0.0,0.12666810966810965
+LoRA-ResNet18_Base_r8,sound_alike,baby crying,cat caterwauling,image,people hiccup > dog whimpering > people sneezing > cat growling > dog barking,,0.0,0.12666810966810965
+LoRA-ResNet18_Base_r8,sound_alike,baby crying,cat caterwauling,audio,people sobbing > cat meowing,,0.0,0.12666810966810965
+LoRA-ResNet18_Base_r8,sound_alike,raining,fire crackling,image,lighting firecrackers > machine gun shooting > playing gong,,0.0,0.12666810966810965
+LoRA-ResNet18_Base_r8,sound_alike,raining,fire crackling,audio,wind rustling leaves > people eating,,0.0,0.12666810966810965
+LoRA-ResNet18_Base_r8,sound_alike,typing on computer keyboard,tap dancing,image,typing on typewriter > cell phone buzzing > rope skipping > skateboarding,,0.4,0.12666810966810965
+LoRA-ResNet18_Base_r8,sound_alike,typing on computer keyboard,tap dancing,audio,typing on typewriter > people finger snapping > rope skipping,,0.4,0.12666810966810965
+LoRA-ResNet18_Base_r8,unrelated_control,dog barking,playing piano,image,dog howling > cat meowing > playing zither > playing theremin,,0.0,0.12666810966810965
+LoRA-ResNet18_Base_r8,unrelated_control,dog barking,playing piano,audio,"dog bow-wow > playing steel guitar, slide guitar",,0.0,0.12666810966810965
+LoRA-ResNet18_Base_r8,unrelated_control,train horning,frog croaking,image,"railroad car, train wagon > roller coaster running > fly, housefly buzzing",,0.0,0.12666810966810965
+LoRA-ResNet18_Base_r8,unrelated_control,train horning,frog croaking,audio,"vehicle horn, car horn, honking > mosquito buzzing > people burping > people whistling",,0.0,0.12666810966810965
+LoRA-ResNet50-r8_Base_x2InfoNCE,same_animal,dog barking,dog howling,image,cat caterwauling,,0.0,0.11049747474747475
+LoRA-ResNet50-r8_Base_x2InfoNCE,same_animal,dog barking,dog howling,audio,dog bow-wow > coyote howling,,0.0,0.11049747474747475
+LoRA-ResNet50-r8_Base_x2InfoNCE,same_animal,cat purring,cat growling,image,cat hissing > dog growling,,0.3333333333333333,0.11049747474747475
+LoRA-ResNet50-r8_Base_x2InfoNCE,same_animal,cat purring,cat growling,audio,chinchilla barking > cat hissing,,0.3333333333333333,0.11049747474747475
+LoRA-ResNet50-r8_Base_x2InfoNCE,related,dog howling,cat meowing,image,dog barking > dog bow-wow,,0.0,0.11049747474747475
+LoRA-ResNet50-r8_Base_x2InfoNCE,related,dog howling,cat meowing,audio,coyote howling > cat caterwauling,,0.0,0.11049747474747475
+LoRA-ResNet50-r8_Base_x2InfoNCE,related,"male speech, man speaking",male singing,image,yodelling > child singing,,0.0,0.11049747474747475
+LoRA-ResNet50-r8_Base_x2InfoNCE,related,"male speech, man speaking",male singing,audio,"rapping > female speech, woman speaking > singing choir",,0.0,0.11049747474747475
+LoRA-ResNet50-r8_Base_x2InfoNCE,related,"playing violin, fiddle",playing double bass,image,playing harmonica > playing cello,,0.3333333333333333,0.11049747474747475
+LoRA-ResNet50-r8_Base_x2InfoNCE,related,"playing violin, fiddle",playing double bass,audio,playing clarinet > playing cello,,0.3333333333333333,0.11049747474747475
+LoRA-ResNet50-r8_Base_x2InfoNCE,related,raining,waterfall burbling,image,lighting firecrackers > stream burbling,,0.5,0.11049747474747475
+LoRA-ResNet50-r8_Base_x2InfoNCE,related,raining,waterfall burbling,audio,stream burbling,,0.5,0.11049747474747475
+LoRA-ResNet50-r8_Base_x2InfoNCE,related,thunder,fireworks banging,image,foghorn > lighting firecrackers > strike lighter,,0.25,0.11049747474747475
+LoRA-ResNet50-r8_Base_x2InfoNCE,related,thunder,fireworks banging,audio,wind noise > lighting firecrackers,,0.25,0.11049747474747475
+LoRA-ResNet50-r8_Base_x2InfoNCE,sound_alike,baby crying,cat caterwauling,image,people coughing > people sneezing > dog whimpering > dog growling > dog barking,,0.0,0.11049747474747475
+LoRA-ResNet50-r8_Base_x2InfoNCE,sound_alike,baby crying,cat caterwauling,audio,people sobbing > cat meowing,,0.0,0.11049747474747475
+LoRA-ResNet50-r8_Base_x2InfoNCE,sound_alike,raining,fire crackling,image,lighting firecrackers > strike lighter,,0.0,0.11049747474747475
+LoRA-ResNet50-r8_Base_x2InfoNCE,sound_alike,raining,fire crackling,audio,wind rustling leaves > mouse pattering,,0.0,0.11049747474747475
+LoRA-ResNet50-r8_Base_x2InfoNCE,sound_alike,typing on computer keyboard,tap dancing,image,cell phone buzzing > door slamming > rope skipping,,0.0,0.11049747474747475
+LoRA-ResNet50-r8_Base_x2InfoNCE,sound_alike,typing on computer keyboard,tap dancing,audio,typing on typewriter > writing on blackboard with chalk > hammering nails,,0.0,0.11049747474747475
+LoRA-ResNet50-r8_Base_x2InfoNCE,unrelated_control,dog barking,playing piano,image,dog bow-wow > cat meowing > playing zither > playing theremin,,0.14285714285714285,0.11049747474747475
+LoRA-ResNet50-r8_Base_x2InfoNCE,unrelated_control,dog barking,playing piano,audio,"dog bow-wow > dog howling > playing hammond organ > playing steel guitar, slide guitar",,0.14285714285714285,0.11049747474747475
+LoRA-ResNet50-r8_Base_x2InfoNCE,unrelated_control,train horning,frog croaking,image,"railroad car, train wagon > ice cream truck, ice cream van > vehicle horn, car horn, honking > roller coaster running > fly, housefly buzzing > people farting",,0.25,0.11049747474747475
+LoRA-ResNet50-r8_Base_x2InfoNCE,unrelated_control,train horning,frog croaking,audio,"railroad car, train wagon > vehicle horn, car horn, honking > horse neighing > duck quacking",,0.25,0.11049747474747475
+LoRA-ResNet50_Base_r8,same_animal,dog barking,dog howling,image,cat caterwauling,,0.0,0.142755291005291
+LoRA-ResNet50_Base_r8,same_animal,dog barking,dog howling,audio,dog bow-wow > coyote howling,,0.0,0.142755291005291
+LoRA-ResNet50_Base_r8,same_animal,cat purring,cat growling,image,cat caterwauling > dog growling,,0.0,0.142755291005291
+LoRA-ResNet50_Base_r8,same_animal,cat purring,cat growling,audio,cat hissing,,0.0,0.142755291005291
+LoRA-ResNet50_Base_r8,related,dog howling,cat meowing,image,cat caterwauling > dog barking,,0.3333333333333333,0.142755291005291
+LoRA-ResNet50_Base_r8,related,dog howling,cat meowing,audio,coyote howling > cat caterwauling,,0.3333333333333333,0.142755291005291
+LoRA-ResNet50_Base_r8,related,"male speech, man speaking",male singing,image,"playing shofar > female speech, woman speaking",,0.3333333333333333,0.142755291005291
+LoRA-ResNet50_Base_r8,related,"male speech, man speaking",male singing,audio,"female speech, woman speaking > female singing",,0.3333333333333333,0.142755291005291
+LoRA-ResNet50_Base_r8,related,"playing violin, fiddle",playing double bass,image,playing cello,,0.5,0.142755291005291
+LoRA-ResNet50_Base_r8,related,"playing violin, fiddle",playing double bass,audio,playing saxophone > playing cello,,0.5,0.142755291005291
+LoRA-ResNet50_Base_r8,related,raining,waterfall burbling,image,lighting firecrackers > stream burbling,,0.5,0.142755291005291
+LoRA-ResNet50_Base_r8,related,raining,waterfall burbling,audio,stream burbling,,0.5,0.142755291005291
+LoRA-ResNet50_Base_r8,related,thunder,fireworks banging,image,foghorn > missile launch,,0.0,0.142755291005291
+LoRA-ResNet50_Base_r8,related,thunder,fireworks banging,audio,wind noise > lighting firecrackers,,0.0,0.142755291005291
+LoRA-ResNet50_Base_r8,sound_alike,baby crying,cat caterwauling,image,people giggling > people sneezing > dog barking,,0.0,0.142755291005291
+LoRA-ResNet50_Base_r8,sound_alike,baby crying,cat caterwauling,audio,people sobbing > cat meowing,,0.0,0.142755291005291
+LoRA-ResNet50_Base_r8,sound_alike,raining,fire crackling,image,lighting firecrackers > people eating,,0.3333333333333333,0.142755291005291
+LoRA-ResNet50_Base_r8,sound_alike,raining,fire crackling,audio,wind rustling leaves > people eating,,0.3333333333333333,0.142755291005291
+LoRA-ResNet50_Base_r8,sound_alike,typing on computer keyboard,tap dancing,image,cell phone buzzing > writing on blackboard with chalk > door slamming > people shuffling,,0.0,0.142755291005291
+LoRA-ResNet50_Base_r8,sound_alike,typing on computer keyboard,tap dancing,audio,typing on typewriter > people finger snapping > playing table tennis,,0.0,0.142755291005291
+LoRA-ResNet50_Base_r8,unrelated_control,dog barking,playing piano,image,cat caterwauling > cat meowing > mouse squeaking > playing theremin > playing vibraphone,,0.0,0.142755291005291
+LoRA-ResNet50_Base_r8,unrelated_control,dog barking,playing piano,audio,"dog bow-wow > playing steel guitar, slide guitar",,0.0,0.142755291005291
+LoRA-ResNet50_Base_r8,unrelated_control,train horning,frog croaking,image,"train whistling > ice cream truck, ice cream van > roller coaster running > duck quacking > people farting",,0.125,0.142755291005291
+LoRA-ResNet50_Base_r8,unrelated_control,train horning,frog croaking,audio,"railroad car, train wagon > vehicle horn, car horn, honking > people farting > people burping",,0.125,0.142755291005291
